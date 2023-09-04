@@ -1,7 +1,5 @@
 Welcome to the game-console-dice wiki!
 
-Welcome to the game-console-2048 wiki!
-
 The game-console-dice repo is created as a #LearnToCode project. It is not meant to be a distributable product, thus the absence of build or package releases.
 
 To work with the game-console-dice repo, use any of the following:
